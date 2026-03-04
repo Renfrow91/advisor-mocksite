@@ -1,0 +1,124 @@
+I'm sorry. Here it is. Copy everything below this line:<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Meridian Wealth Advisors</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root { --navy: #0f1e2e; --gold: #c9a96e; --cream: #f8f5f0; --mid: #4a5568; --light: #e8e2d9; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--cream); color: var(--navy); }
+    nav { background: var(--navy); padding: 0 60px; display: flex; align-items: center; justify-content: space-between; height: 72px; position: sticky; top: 0; z-index: 100; }
+    .logo { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: #fff; }
+    .logo span { color: var(--gold); }
+    nav ul { list-style: none; display: flex; gap: 36px; }
+    nav ul li a { text-decoration: none; color: rgba(255,255,255,0.7); font-size: 13px; }
+    nav ul li a:hover { color: var(--gold); }
+    .nav-cta { background: var(--gold); color: var(--navy) !important; padding: 10px 22px; font-weight: 500 !important; }
+    .hero { background: var(--navy); padding: 100px 60px 80px; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .hero-eyebrow { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; }
+    .hero h1 { font-family: 'Cormorant Garamond', serif; font-size: 58px; font-weight: 300; line-height: 1.1; color: #fff; margin-bottom: 24px; }
+    .hero h1 em { font-style: italic; color: var(--gold); }
+    .hero p { color: rgba(255,255,255,0.6); font-size: 15px; line-height: 1.7; margin-bottom: 36px; }
+    .hero-btns { display: flex; gap: 16px; align-items: center; }
+    .btn-primary { background: var(--gold); color: var(--navy); padding: 14px 32px; font-size: 13px; font-weight: 500; text-decoration: none; }
+    .btn-ghost { color: rgba(255,255,255,0.7); font-size: 13px; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.3); padding-bottom: 2px; }
+    .hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+    .stat-box { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); padding: 32px 28px; }
+    .stat-number { font-family: 'Cormorant Garamond', serif; font-size: 48px; font-weight: 300; color: var(--gold); line-height: 1; margin-bottom: 8px; }
+    .stat-label { font-size: 12px; color: rgba(255,255,255,0.45); line-height: 1.4; }
+    .services { padding: 80px 60px; background: var(--cream); }
+    .section-eyebrow { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
+    .section-title { font-family: 'Cormorant Garamond', serif; font-size: 42px; font-weight: 300; line-height: 1.15; color: var(--navy); margin-bottom: 48px; }
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+    .service-card { background: #fff; padding: 40px 32px; border-top: 3px solid transparent; transition: border-color 0.3s; }
+    .service-card:hover { border-color: var(--gold); }
+    .service-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 400; margin-bottom: 12px; }
+    .service-card p { font-size: 13px; color: var(--mid); line-height: 1.7; }
+    .calculator-section { background: var(--navy); padding: 80px 60px; }
+    .calc-header { text-align: center; margin-bottom: 48px; }
+    .calc-header .section-eyebrow { color: var(--gold); }
+    .calc-header .section-title { color: #fff; font-size: 46px; margin-bottom: 0; }
+    .calc-header p { color: rgba(255,255,255,0.55); font-size: 15px; margin-top: 16px; max-width: 520px; margin-left: auto; margin-right: auto; line-height: 1.7; }
+    .calc-wrapper { max-width: 960px; margin: 0 auto; overflow: hidden; box-shadow: 0 40px 80px rgba(0,0,0,0.4); }
+    .calc-wrapper iframe { display: block; width: 100%; height: 820px; border: none; background: transparent; }
+    .testimonial { padding: 80px 60px; background: var(--light); display: grid; grid-template-columns: 1fr 2fr; gap: 80px; align-items: center; }
+    .testimonial-left h2 { font-family: 'Cormorant Garamond', serif; font-size: 38px; font-weight: 300; line-height: 1.2; }
+    .testimonial-left h2 em { font-style: italic; color: var(--gold); }
+    .testimonial-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .testimonial-card { background: #fff; padding: 28px; }
+    .quote { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-style: italic; line-height: 1.5; margin-bottom: 16px; }
+    .quote-author { font-size: 12px; color: var(--mid); }
+    footer { background: var(--navy); padding: 48px 60px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid rgba(255,255,255,0.06); }
+    footer .logo { font-size: 18px; }
+    footer p { font-size: 12px; color: rgba(255,255,255,0.3); }
+    footer nav ul { list-style: none; display: flex; gap: 24px; }
+    footer nav ul li a { text-decoration: none; color: rgba(255,255,255,0.7); font-size: 12px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">Meridian <span>Wealth</span></div>
+    <ul>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Planning Tools</a></li>
+      <li><a href="#">Insights</a></li>
+      <li><a href="#" class="nav-cta">Schedule a Call</a></li>
+    </ul>
+  </nav>
+  <section class="hero">
+    <div>
+      <div class="hero-eyebrow">Independent Wealth Management</div>
+      <h1>Clarity for<br>every <em>chapter</em><br>of your life.</h1>
+      <p>From retirement planning to long-term care, we help families build financial strategies that hold up when it matters most.</p>
+      <div class="hero-btns">
+        <a href="#" class="btn-primary">Start Your Plan</a>
+        <a href="#" class="btn-ghost">See our approach</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-box"><div class="stat-number">$2.4B</div><div class="stat-label">Assets under management</div></div>
+      <div class="stat-box"><div class="stat-number">28+</div><div class="stat-label">Years of independent advisory</div></div>
+      <div class="stat-box"><div class="stat-number">94%</div><div class="stat-label">Client retention rate</div></div>
+      <div class="stat-box"><div class="stat-number">1,200</div><div class="stat-label">Families served nationwide</div></div>
+    </div>
+  </section>
+  <section class="services">
+    <div class="section-eyebrow">What We Do</div>
+    <div class="section-title">Comprehensive planning<br>for every horizon.</div>
+    <div class="services-grid">
+      <div class="service-card"><h3>Retirement Income Planning</h3><p>We build distribution strategies designed to make your savings last — no matter how long retirement runs.</p></div>
+      <div class="service-card"><h3>Long-Term Care Strategies</h3><p>Protecting your assets and your family from the costs of extended care — before a crisis forces the decision.</p></div>
+      <div class="service-card"><h3>Estate & Legacy Planning</h3><p>Thoughtful structures that transfer wealth efficiently and preserve what you've built for the next generation.</p></div>
+    </div>
+  </section>
+  <section class="calculator-section">
+    <div class="calc-header">
+      <div class="section-eyebrow">Planning Tool</div>
+      <div class="section-title">Long-Term Care Cost Estimator</div>
+      <p>See what care could cost in your state — and start building a strategy around the real numbers.</p>
+    </div>
+    <div class="calc-wrapper">
+      <iframe src="https://ltc-care-cost.vercel.app" frameborder="0" allowtransparency="true"></iframe>
+    </div>
+  </section>
+  <section class="testimonial">
+    <div class="testimonial-left">
+      <h2>Trusted by families who <em>plan ahead.</em></h2>
+    </div>
+    <div class="testimonial-cards">
+      <div class="testimonial-card"><div class="quote">"They showed us what care could actually cost. We had no idea. Now we do — and we have a plan."</div><div class="quote-author">— Robert & Carol T., Arizona</div></div>
+      <div class="testimonial-card"><div class="quote">"Meridian didn't just manage our money. They helped us see around corners we didn't know were there."</div><div class="quote-author">— James H., Texas</div></div>
+      <div class="testimonial-card"><div class="quote">"The long-term care conversation was uncomfortable at first. Now I'm grateful we had it at 58, not 72."</div><div class="quote-author">— Linda M., Florida</div></div>
+      <div class="testimonial-card"><div class="quote">"Professional, honest, and they actually listen. Rare in this industry."</div><div class="quote-author">— David & Susan K., Colorado</div></div>
+    </div>
+  </section>
+  <footer>
+    <div class="logo">Meridian <span>Wealth</span></div>
+    <p>© 2026 Meridian Wealth Advisors. All rights reserved.</p>
+    <nav><ul><li><a href="#">Privacy</a></li><li><a href="#">Disclosures</a></li><li><a href="#">Contact</a></li></ul></nav>
+  </footer>
+</body>
+</html>
